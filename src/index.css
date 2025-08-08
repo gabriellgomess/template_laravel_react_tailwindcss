@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./theme/themes.css";
+
+/* Reset/ajustes base */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg-100);
+  color: var(--text-100);
+}

@@ -1,0 +1,33 @@
+/* Temas com variáveis CSS. Para criar um novo tema, copie um bloco e ajuste as cores.
+   O tema ativo é escolhido pelo atributo [data-theme] no <html>.
+*/
+
+:root,
+[data-theme="default"] {
+  --primary-100: #7FB3D5;
+  --primary-200: #6296b7;
+  --primary-300: #195775;
+  --accent-100: #F7CAC9;
+  --accent-200: #926b6a;
+  --text-100: #333333;
+  --text-200: #5c5c5c;
+  --bg-100: #F5F5DC;
+  --bg-200: #ebebd2;
+  --bg-300: #c2c2aa;
+}
+
+/* Exemplo de tema alternativo (ajuste como quiser) */
+[data-theme="alt"] {
+  --primary-100: #a3d5ff;
+  --primary-200: #6fb6ef;
+  --primary-300: #1e6bb8;
+  --accent-100: #ffd6a3;
+  --accent-200: #b8833b;
+  --text-100: #1f2937;
+  --text-200: #4b5563;
+  --bg-100: #f8fafc;
+  --bg-200: #eef2f7;
+  --bg-300: #e2e8f0;
+}
+
+
